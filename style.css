@@ -1,0 +1,43 @@
+.profile-img {
+  height: 300px;
+  border-radius: 50%;
+}
+
+.first-section {
+  background-color: #124170;
+}
+
+.third-section {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.skill-cards {
+  font-size: 23px;
+}
+
+.heading-text {
+  font-size: 40px;
+  color: #ddf4e7;
+}
+
+.second-section-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 60px;
+}
+
+@media (max-width: 768px) {
+  .second-section-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .third-section {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.second-header {
+  color: #26667f;
+}
